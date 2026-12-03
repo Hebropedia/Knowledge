@@ -821,4 +821,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/the_hunger_games_sunrise_on_the_reaping.html</loc>
+    <lastmod>Thu Dec 03 2026 00:00:00 GMT+0200 (Israel Standard Time)</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
