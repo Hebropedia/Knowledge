@@ -1427,4 +1427,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/terracotta_army.html</loc>
+    <lastmod>Wed Dec 09 2026 00:00:00 GMT+0200 (Israel Standard Time)</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
