@@ -1475,4 +1475,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/alexandria_ocasio-cortez.html</loc>
+    <lastmod>Thu Dec 10 2026 00:00:00 GMT+0200 (Israel Standard Time)</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
