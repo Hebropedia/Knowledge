@@ -1643,4 +1643,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/killing_of_jonbent_ramsey.html</loc>
+    <lastmod>Sat Dec 12 2026 00:00:00 GMT+0200 (Israel Standard Time)</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
