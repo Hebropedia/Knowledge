@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTTP – היברופדיה</title>
+<meta name="description" content="פרוטוקול HTTP הוא הבסיס לתקשורת נתונים ברשת האינטרנט ומנהל את העברת הודעות הבקשה והתגובה בין לקוחות לשרתים. לאורך השנים התפתח הפרוטוקול מגרסאות בסיסיות לגרסאות מתקדמות כמו HTTP/2 ו-HTTP/3, המשפרות משמעותית את מהירות הטעינה, מפחיתות השהיות ומציעות אבטחה מתקדמת וניהול יעיל של משאבים.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/http.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HTTP – היברופדיה">
+<meta property="og:description" content="פרוטוקול HTTP הוא הבסיס לתקשורת נתונים ברשת האינטרנט ומנהל את העברת הודעות הבקשה והתגובה בין לקוחות לשרתים. לאורך השנים התפתח הפרוטוקול מגרסאות בסיסיות לגרסאות מתקדמות כמו HTTP/2 ו-HTTP/3, המשפרות משמעותית את מהירות הטעינה, מפחיתות השהיות ומציעות אבטחה מתקדמת וניהול יעיל של משאבים.">
+<meta property="og:url" content="https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/http.html">
+<meta property="og:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/HTTP_logo.svg/960px-HTTP_logo.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"HTTP","description":"פרוטוקול HTTP הוא הבסיס לתקשורת נתונים ברשת האינטרנט ומנהל את העברת הודעות הבקשה והתגובה בין לקוחות לשרתים. לאורך השנים התפתח הפרוטוקול מגרסאות בסיסיות לגרסאות מתקדמות כמו HTTP/2 ו-HTTP/3, המשפרות משמעותית את מהירות הטעינה, מפחיתות השהיות ומציעות אבטחה מתקדמת וניהול יעיל של משאבים.","datePublished":"2026-12-25T11:13:49.784Z","inLanguage":"he","publisher":{"@type":"Organization","name":"היברופדיה","url":"https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge"},"isBasedOn":{"@type":"WebPage","url":"https://en.wikipedia.org/wiki/HTTP","name":"HTTP — Wikipedia"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--navy:#0d1b3e;--navy2:#1a2f5e;--accent:#38bdf8;--accent2:#0ea5e9;--text:#1e293b;--muted:#64748b;--bg:#f1f5f9;--white:#fff;--border:#e2e8f0;}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}body{font-family:"Heebo","Arial",sans-serif;background:var(--bg);color:var(--text);line-height:1.85;font-size:17px;}.skip-link{position:absolute;top:-100px;right:0;z-index:9999;background:var(--accent);color:#000;padding:.6rem 1.2rem;font-weight:700;text-decoration:none;border-radius:0 0 0 8px;transition:top .2s;}.skip-link:focus{top:0;}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}*:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}header{background:var(--navy);padding:0 1.5rem;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.35);}.header-inner{max-width:1100px;margin:0 auto;height:62px;display:flex;align-items:center;justify-content:space-between;gap:1rem;}.logo-wrap{display:flex;align-items:center;gap:.6rem;text-decoration:none;}.logo-img{height:38px;width:auto;}.logo-text{color:#fff;font-size:1.25rem;font-weight:800;}.logo-text .en{color:var(--accent);font-size:.78rem;font-weight:400;display:block;line-height:1;}nav.hnav{display:flex;gap:1.5rem;}nav.hnav a{color:#94a3b8;text-decoration:none;font-size:.88rem;transition:color .2s;}nav.hnav a:hover,nav.hnav a:focus{color:#fff;}footer{background:var(--navy);color:#94a3b8;padding:2.25rem 1.5rem;font-size:.84rem;line-height:1.75;}.ft-inner{max-width:1100px;margin:0 auto;}.ft-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;margin-bottom:1.5rem;}.ft-brand .bn{color:#fff;font-size:1rem;font-weight:700;margin-bottom:.3rem;}.ft-links h3{color:#e2e8f0;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:.65rem;}.ft-links ul{list-style:none;}.ft-links li+li{margin-top:.4rem;}.ft-links a{color:#64748b;text-decoration:none;transition:color .2s;}.ft-links a:hover{color:#e2e8f0;}.ft-bottom{border-top:1px solid #1e3a5f;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.79rem;color:#475569;}.ft-bottom a{color:#64748b;text-decoration:none;}.ft-bottom a:hover{color:#e2e8f0;}@media(max-width:600px){nav.hnav{display:none;}}main{max-width:860px;margin:2.5rem auto;padding:0 1.5rem 4rem;}.article-card{background:var(--white);border-radius:16px;padding:2.75rem;box-shadow:0 1px 4px rgba(0,0,0,.07),0 6px 24px rgba(0,0,0,.05);}.article-meta{display:flex;align-items:center;gap:.85rem;margin-bottom:1.1rem;flex-wrap:wrap;}.badge-site{background:#dbeafe;color:#1e40af;font-size:.75rem;padding:.3rem .85rem;border-radius:20px;font-weight:700;}.date-label{color:#94a3b8;font-size:.82rem;}h1{font-size:2.1rem;font-weight:800;color:#0f172a;margin-bottom:1.35rem;line-height:1.3;}.hero-img-link{display:block;position:relative;margin-bottom:1.75rem;border-radius:12px;overflow:hidden;}.hero-img{width:100%;max-height:400px;object-fit:cover;display:block;}.img-credit{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff;font-size:.77rem;padding:.5rem .85rem;text-align:center;opacity:0;transition:opacity .2s;}.hero-img-link:hover .img-credit,.hero-img-link:focus .img-credit{opacity:1;}.summary-box{background:#f0f9ff;border-right:5px solid var(--accent2);border-radius:0 12px 12px 0;padding:1.25rem 1.5rem;margin-bottom:2.25rem;}.summary-label{font-size:.72rem;font-weight:800;color:#0369a1;text-transform:uppercase;letter-spacing:.09em;margin-bottom:.5rem;}.summary-box p{color:#0c4a6e;line-height:1.75;font-size:1.02rem;}.pro-warning{background:#fef2f2;border:2px solid #ef4444;border-radius:10px;padding:1rem 1.25rem;margin-bottom:1.75rem;font-size:.93rem;color:#7f1d1d;line-height:1.65;}.article-body h2{font-size:1.3rem;font-weight:700;color:#0f172a;margin:2.5rem 0 .85rem;padding-bottom:.5rem;border-bottom:2px solid var(--border);}.article-body p{margin-bottom:1.15rem;color:#334155;}.article-body p:last-child{margin-bottom:0;}.attribution-bar{background:#f8fafc;border-top:1px solid var(--border);padding:1.1rem 2.75rem;}.attribution-bar p{font-size:.82rem;color:#64748b;}.attribution-bar a{color:var(--accent2);text-decoration:none;}.attribution-bar a:hover{text-decoration:underline;}.disclaimer-banner{background:#fffbeb;border-top:1px solid #fde68a;padding:.85rem 2.75rem;font-size:.8rem;color:#78350f;}.disclaimer-banner a{color:#92400e;}@media(max-width:600px){.article-card{padding:1.35rem;}h1{font-size:1.6rem;}.attribution-bar,.disclaimer-banner{padding-right:1.35rem;padding-left:1.35rem;}}</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
+<header role="banner">
+<div class="header-inner">
+<a href="index.html" class="logo-wrap" aria-label="היברופדיה — דף הבית">
+<img src="logo.png" alt="היברופדיה" class="logo-img" onerror="this.style.display='none'">
+<div class="logo-text">היברופדיה<span class="en">HEBROPEDIA</span></div>
+</a>
+<a href="index.html" class="hnav-back">← כל הערכים</a>
+</div>
+</header>
+<main id="main-content" role="main">
+<article class="article-card" aria-labelledby="article-title">
+<div class="article-meta">
+<span class="badge-site">היברופדיה</span>
+<time class="date-label" datetime="2026-12-25">תורגם: 25/12/2026</time>
+</div>
+<h1 id="article-title">HTTP</h1>
+<a href="https://commons.wikimedia.org/wiki/File:HTTP_logo.svg" target="_blank" rel="noopener noreferrer" class="hero-img-link" aria-label="לחץ לפרטי התמונה ומייחוס ב-Wikimedia"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/HTTP_logo.svg/960px-HTTP_logo.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="HTTP" class="hero-img" loading="lazy"><span class="img-credit" aria-hidden="true">ייחוס תמונה ←</span></a>
+
+<div class="summary-box" role="note" aria-label="תקציר">
+<div class="summary-label">תקציר</div>
+<p>פרוטוקול HTTP הוא הבסיס לתקשורת נתונים ברשת האינטרנט ומנהל את העברת הודעות הבקשה והתגובה בין לקוחות לשרתים. לאורך השנים התפתח הפרוטוקול מגרסאות בסיסיות לגרסאות מתקדמות כמו HTTP/2 ו-HTTP/3, המשפרות משמעותית את מהירות הטעינה, מפחיתות השהיות ומציעות אבטחה מתקדמת וניהול יעיל של משאבים.</p>
+</div>
+<div class="article-body">
+<p>פרוטוקול העברת היפר-טקסט (Hypertext Transfer Protocol, ובקיצור: HTTP) הוא פרוטוקול שכבת היישום (application layer protocol) בחבילת פרוטוקול האינטרנט המשמש מערכות מידע מבוזרות, שיתופיות והיפר-מדיום. פרוטוקול HTTP מהווה את הבסיס לתקשורת נתונים ברשת העולמית (World Wide Web), שבה מסמכי היפר-טקסט כוללים קישורים היפר-טקסטואליים למשאבים אחרים שהמשתמש יכול לגשת אליהם בקלות, למשל באמצעות לחיצה על עכבר או הקשה על מסך בדפדפן רשת (web browser).</p>
+<p>פרוטוקול HTTP הוא פרוטוקול בקשה-תגובה (request–response protocol) המבוסס על מודל לקוח-שרת (client–server model). עסקה מתחילה בכך שקליינט או לקוח מגיש בקשה לשרת, השרת מנסה למלא את הבקשה ומחזיר תגובה ללקוח המתארת את אופן הטיפול בבקשה, ואופציונלית מכילה מששאב מבוקש כגון מסמך HTML או תוכן אחר.</p>
+<p>בתרחיש נפוץ, דפדפן רשת מתפקד כלקוח, ושרת אינטרנט (web server), המארח אתר אחד או יותר, הוא השרת. דפדפן רשת הוא דוגמה לסוכן משתמש (user agent, ובקיצור UA). סוגים אחרים של סוכני משתמש כוללים תוכנות אינדוקס המשמשות ספקי חיפוש (סורקי רשת או web crawlers), דפדפני קול, אפליקציות מובייל ותוכנות אחרות המנגישות, צורכות או מציגות תוכן רשת.</p>
+<p>פרוטוקול HTTP נועד לאפשר לאלמנטי רשת ביניים לשפר או לאפשר תקשורת בין לקוחות לשרתים. אתרי אינטרנט עתירי תעבורה נהנים לרוב משרתי מטמון אינטרנט (web cache servers) המספקים תוכן בשמם של שרתי מקור במטרה לשפר את זמני התגובה. דפדפני רשת שומרים במטמון משאבי אינטרנט שנעשה בהם שימוש קודם ומשתמשים בהם מחדש, בכל עת שניתן, כדי לצמצם את תעבורת הרשת. שרתי פרוکسی של HTTP (HTTP proxy servers) בגבולות רשת פרטית יכולים להקל על התקשורת עבור לקוחות ללא כתובת ניתנת לניתוב גלובלי, באמצעות העברת הודעות מול שרטים חיצוניים.</p>
+<p>כדי לאפשר לצומתי HTTP ביניים (שרתי פרוקסי, מטמוני אינטרנט וכדומה) לבצע את תפקידיהם, חלק מותרות הכותרת של HTTP (הנמצאות בבקשות/תגובות HTTP) מנוהלות מקפצה-אחר-קפצה (hop-by-hop) בעוד שכותרות HTTP אחרות מנוהלות מקצה-לקצה (end-to-end, כלומר מנוהלות אך ורק על ידי הלקוח המקור ושרת היעד).</p>
+<p>משאב רשת ממוتר באמצעות מאתר משאבים אחיד (uniform resource locator, ובקיצור URL), תוך שימוש בסכמות מזהה המשאבים האחיד (Uniform Resource Identifier, ובקיצור URI) http ו-https. מזהי URI מקודדים כקישורים היפר-טקסטואליים במסמכי HTML, על מנת ליצור מסמכי היפר-טקסט מקושרים הדדית.</p>
+<h2>גרסאות (Versions)</h2><p>הפרוטוקול עבר עדכונים ושינויים לאורך הזמן. גרסה מזוהה כ-HTTP/# כאשר # הוא מספר הגרסה. מאמר זה סוקר היבטים של כלל הגרסאות אך מספק סיקור עיקרי עבור HTTP/0.9, HTTP/1.0 ו-HTTP/1.1. מאמרים נפרדים מכסים בפירוט את HTTP/2 ואת HTTP/3.</p>
+<p>ב-HTTP/1.0, חיבור TCP נפרד לאותו השרת נוצר עבור כל בקשת מששאב.</p>
+<p>ב-HTTP/1.1, במקום זאת, ניתן לעשות שימוש חוזר בחיבור TCP כדי לבצע בקשות משאב מרובות (כלומר של עמודי HTML, מסגרות, תמונות, סקריפטים, גיליונות עיצוב וכדומה). לפיכך, תקשורת ב-HTTP/1.1 חווה פחות השהיה (latency) מכיוון שהקמת חיבורי TCP מציגה תקורה (overhead) ניכרת, במיוחד תחת תנאי עומס גבוה.</p>
+<p>שיפורים שנוספו עם HTTP/2 מאפשרים השהיה נמוכה יותר וברוב המקרים מהירויות גבוהות יותר מאשר תקשורת ב-HTTP/1.1. פרוטוקול HTTP/2 מוסיף תמיכה עבור:</p>
+<p>ייצוג בינארי דחוס של מטא-נתונים (כותרות HTTP) במקום ייצוג טקסטואלי, כך שכותרות דורשות הרבה פחות מקום; חיבור TCP/IP יחיד (בדרך כלל מוצפן) לכל דומיין שרת נגיש במקום 2 עד 8 חיבורי TCP/IP; זרם דו-כיווני אחד או יותר לכל חיבור TCP/IP שבו בקשות ותגובות HTTP מפורקות ומשודרות בחבילות קטנות כדי לפתור כמעט לחלוטין את בעיית חסימת ראש התור (head-of-line blocking או HOLB); יכולת דחיפה (push capability) המאפשרת ליישום השרת לשלוח נתונים ללקוחות בכל פעם שנתונים חדשים זמינים (בלי להכריח לקוחות לבקש באופן תקופתי נתונים חדשים מהשרת באמצעות שיטות סקר או polling).</p>
+<p>פרוטוקול HTTP/3 עושה שימוש בפרוטוקולי התעבורה QUIC + UDP במקום TCP. נעשה שימוש אך ורק בש שכבת ה-IP (שעליה נבנים UDP ו-TCP כאחד). הדבר משפר מעט את המהירות הממוצעת של התקשורת ונמנע מבעיית גודש חיבורי TCP המזדמנת שיכולה לחסום זמנית או להאט את זרימת הנתונים של כל הזרמים שלה (צורות נוספות של &quot;חסימת ראש התור&quot;).</p>
+<h2>שימוש (Use)</h2><p>פרוטוקול HTTP/2 נתמך על ידי 71% מאתרי האינטרנט (34.1% HTTP/2 + 36.9% HTTP/3 עם תמיכה לאחור) ונתמך על ידי כמעט כל דפדפני הרשת (מעל 98% מהמשתמשים). הוא נתמך גם על ידי שרתי אינטרנט מרכזיים באמצעות אבטחת שכבת תעבורה (Transport Layer Security או TLS) תוך שימוש בהרחבת משא ומתן לפרוטוקול שכבת היישום (Application-Layer Protocol Negotiation או ALPN) שבה נדרשת גרסה TLS 1.2 או חדשה יותר.</p>
+<p>פרוטוקול HTTP/3 נמצא בשימוש ב-40% מאתרי האינטרנט ונתמך על ידי רוב דפדפני הרשת, כלומר (לפחות באופן חלקי) נתמך על ידי 97% מהמשתמשים. פרוטוקול HTTP/3 משתמש ב-QUIC במקום ב-TCP עבור פרוטוקול התעבורה הבסיסי. בדומה ל-HTTP/2, הוא אינו הופך את הגרסאות המרכזיות הקודמות של הפרוטוקול למיושנות. בשנת 2019, תמיכה ב-HTTP/3 נוספה לראשונה ל-Cloudflare ול-Chrome וכן הופעלה ב-Firefox. ל-HTTP/3 השהיה נמוכה יותר עבור דפי אינטרנט בעולם האמיתי והוא נטען מהר יותר מ-HTTP/2, במקרים מסוימים מהיר פי שלושה מ-HTTP/1.1, שלעיתים קרובות עדיין מהווה את הפרוטוקול היחיד המופעל.</p>
+<p>HTTPS, הגרסה המאובטחת של HTTP, נמצאת בשימוש ב-90.1% מאתרי האינטרנט.</p>
+<h2>שכבת התעבורה (Transport layer)</h2><p>פרוטוקול HTTP מניח קיומו של פרוטוקול שכבת תעבורה בסיסי ואמין. הבחירה הסטנדרטית לפרוטוקול הבסיסי לפני HTTP/3 היא פרוטוקול בקרת שידור (Transmission Control Protocol או TCP). פרוטוקול HTTP/3 משתמש בשכבת תעבורה שונה הנקראת QUIC, המספקת אמינות על גבי פרוטוקול נתוני משתמש בלתי אמין (User Datagram Protocol או UDP). גרסאות HTTP/1.1 וגרסאות מוקדמות יותר הותאמו לשימוש על גבי UDP בלתי אמין ורגיל במצבי מולטיקאסט (multicast) ויוניקאסט (unicast), ובכך יצרו את HTTPMU ו-HTTPU. פרוטוקולים אלו נמצאים בשימוש ב-UPnP ובפרוטוקול גילוי שירותים פשוט (Simple Service Discovery Protocol או SSDP), שני פרוטוקולים המופעלים בדרך כלל ברשת מקומית (LAN).</p>
+<h2>החלפת נתונים (Data exchange)</h2><p>פרוטוקול HTTP הוא פרוטוקול שכבת יישום חסר מצב (stateless) והוא דורש חיבור תעבורת רשת אמין כדי להחליף נתונים בין לקוח לשרת. ביישומים של HTTP, נעשה שימוש בחיבורי TCP/IP דרך פורטים מוכרים (בדרך כלל פורט 80 אם החיבור אינו מוצפן או פורט 443 אם החיבור מוצפן, ראו גם רשימת מספרי פורטים של TCP ו-UDP). ב-HTTP/2, נעשה שימוש בחיבור TCP/IP אחד בתוספת ערוצי פרוטוקול מרובים. ב-HTTP/3, נעשה שימוש בפרוטוקול תעבורת היישום QUIC מעל UDP.</p>
+<h2>הודעות בקשה ותגובה באמצעות חיבורים (Request and response messages through connections)</h2><p>נתונים מוחלפים באמצעות רצף של הודעות בקשה-תגובה המוחלפות על ידי חיבור שכבת סשן או תעבורה. לקוח HTTP מנסה תחילה ליצור חיבור, אמיתי או וירטואלי, מול ששרת. שרת HTTP המאזין לפורט מקבל את החיבור ולאחר מכן ממתין להודעת הבקשה של הלקוח. הלקוח שולח את הודעת בקשת ה-HTTP שלו. עם קבלת הבקשה, השרת שולח בחזרה הודעת תגובת HTTP, הכוללת כותרת או כותרות בתוספת גוף (body) אם הדבר נדרש. גוף הודעת תגובה זו הוא בדרך כלל המשאב המבוקש, אף על פי שניתן להחזיר גם הודעת שגיאה או מידע אחר. בכל עת ומסיבות רבות, הלקוח או השרת יכולים לסגור את החיבור. סגירת חיבור מנוסחת בדרך כלל על ידי כותרת HTTP אחת או יותר בבקשה או בתגובה האחרונה.</p>
+<h2>חיבורים מתמשכים (Persistent connections)</h2><p>ב-HTTP/0.9, חיבור ה-TCP/IP נסגר תמיד לאחר שליחת תגובת השרת, כך שהוא אינו מתמשך כלל.</p>
+<p>ב-HTTP/1.0, חיבור ה-TCP/IP אמור להיסגר תמיד על ידי השרת לאחר שליחת התגובה.</p>
+<p>ב-HTTP/1.1, הוכנס רשמית מנגנון שמירת חיבור (keep-alive mechanism) כך שניתן היה לעשות שימוש חוזר בחיבור עבור יותר מבקשה/תגובה אחת. חיבורים מתמשכים כאלו מפחיתים את השהיית הבקשה באופן ניכר מכיוון שהלקוח אינו צריך לנהל מחדש את משא ומתן חיבור לחיצת היד המשולשת של TCP (TCP 3-Way-Handshake) לאחר שליחת הבקשה הראשונה. תופעת לוואי חיובית נוספת היא שככלל, החיבור הופך למהיר יותר עם הזמן עקב מנגנון ההתנעה האיתטית של TCP (slow-start mechanism).</p>
+<p>פרוטוקול HTTP/1.1 הוסיף גם מיצוק צינורות HTTP (HTTP pipelining) כדי לצמצם עוד יותר את זמן העיכוב בעת שימוש בחיבורים מתמשכים על ידי מתן אפשרות ללקוחות לשלוח בקשות מרובות מבלי להמתין לכל תגובה לגופה. אופטימיזציה זו מעולם לא נחשבה לבטוחה באמת מכיוון ששרתי אינטרנט מעטים ושרתי פרוקסי רבים, במיוחד שרתי פרוקסי שקופים המוצבים באינטרנט/אינטראנט בין לקוחות לשרתים, לא טיפלו בבקשות מצונננות כראוי (הם טיפלו רק בבקשה הראשונה והתעלמו מהאחרות, הם סגרו את החיבור מכיוון שראו נתונים נוספים לאחר הבקשה הראשונה או שחלק מהפרוקסים אף החזירו תגובות שלא לפי הסדר וכו&#39;). בשל כך, רק בקשות HEAD וחלק מבקשות GET (כלומר, מוגבלות לבקשות קבצים אמיתיות ולכן עם כתובות URL ללא מחרוזת שאילתות המשמשת כפקודה וכו&#39;) יכלו לעבור בצנרת במצב בטוח ואידמפוטנטי. לאחר שנים רבות של מאבק בבעיות שהוצגו על ידי הפעלת צינורות (pipelining), תכונה זו הושבתה תחילה ולאחר מכן הוסרה מרוב הדפדפנים. צינורות הוסרו גם עקב ההכרזה על אימוץ HTTP/2.</p>
+<p>פרוטוקול HTTP/2 הרחיב את השימוש בחיבורים מתמשכים באמצעות ריבוב (multiplexing) של בקשות/תגובות מקבילות רבות דרך חיבור TCP/IP יחיד.</p>
+<p>פרוטוקול HTTP/3 אינו משתמש בחיבורי TCP/IP אלא ב-QUIC + UDP.</p>
+<h2>אופטימיזציות לשליפת תוכן (Content retrieval optimizations)</h2><p>ב-HTTP/0.9, מששאב מבוקש נשלח תמיד במלואו.</p>
+<p>פרוטוקול HTTP/1.0 הוסיף כותרות לניהול משאבים שנשמרו במטמון על ידי הלקוח כדי לאפשר בקשות GET מותנות.</p>
+<p>שרת חייב להחזיר את מלוא התוכן של המשאב המבוקש אך ורק אם זמן העדכון האחרון שלו אינו ידוע ללקוח או אם הוא השתנה מאז התגובה המלאה האחרונה לבקשת GET.</p>
+<p>הכותרת Content-Encoding נוספה כדי לציין האם התוכן המוחזר דחוס.</p>
+<p>אם גודל התוכן אינו ידוע מראש (כלומר משום שהוא נוצר באופן דינמי), אזי הכותרת Content-Length לא תיכלל. הלקוח יניח שההעברה הסתיימה כאשר החיבור נסגר, אך סגירה מוקדמת תשאיר את הלקוח עם תוכן חלקי מבלי שהלקוח ידע שהוא חלקי.</p>
+<p>פרוטוקול HTTP/1.1 הציג וגרסאות מאחרות מספקות:</p>
+<p>כותרות לניהול טוב יותר של שליפה מותנית של משאבים שנשמרו במטמון. קידוד העברה במקטעים (Chunked transfer encoding) המאפשר לתוכן להיות מוזרם במקטעים על מנת לשדרו באופן אמין גם כאשר השרת אינו יודע את אורכו מראש (כלומר מכיוון שהוא מיוצר באופן דינמי וכו&#39;). שירור טווח בייטים (Byte range serving) המאפשר ללקוח לבקש חלקים (טווחי בייטים) של מששאב. זה שימושי לחידוש הורדה שנקטעה (כאשר קובץ גדול מאוד), כאשר יש להציג רק חלק מתוכן או להוסיף אותו באופן דינמי לחלק שכבר גלוי על ידי הדפדפן (כלומר רק הערה הראשונה או הבאות n של עמוד אינטרנט) על מנת לחסוך זמן, רוחב פס ומשאבי מערכת וכו&#39;.</p>
+<h2>סשן יישום (Application session)</h2><p>כפרוטוקול חסר מצב (stateless), פרוטוקול HTTP אינו דורש משרת האינטרנט לשמור מידע או סטטוס על כל משתמש למשך מספר בקשות. אם יישום אינטרנט זקוק לסשן יישום, הוא מטמיע זאת באמצעות עוגיות HTTP (HTTP cookies), משתנים מוסתרים בטופס אינטרנט או מנגנון אחר.</p>
+<p>בדרך כלל, כדי להתחיל סשן, מתבצעת התחברות אינטראקטיבית (login), וכדי לסיים סשן, המשתמש מבקש התנתקות (logout). פעולות אלו עושות שימוש במנגנון אימות מותאם אישית, ולא באימות HTTP.</p>
+<h2>אימות (Authentication)</h2><p>פרוטוקול HTTP מספק סכמות אימות מרובות כגון אימות גישה בסיסי (basic access authentication) ואימות גישה בתקציר (digest access authentication) הפועלות באמצעות מנגנון אתגר-מענה (challenge–response mechanism) שבו השרת מזהה ומוציא אתגר לפני אספקת התוכן המבוקש.</p>
+<p>פרוטוקול HTTP מספק מסגרת כללית לבקרת גישה ואימות, באמצעות סט הניתן להרחבה של סכמות אימות אתגר-מענה, אשר יכולות להיות בשימוש על ידי שרת כדי לאתגר בקשת לקוח ועל ידי לקוח כדי לספק פרטי אימות.</p>
+<p>מנגנוני האימות המתוארים לעיל שייכים לפרוטוקול HTTP ומנוהלים על ידי תוכנת ה-HTTP של הלקוח והשרת (אם הם מוגדרים לדרוש אימות לפני מתן אפשרות גישה ללקוח למשאב אינטרנט אחד או יותר), ולא על ידי יישומי האינטרנט המשתמשים בסשן יישום.</p>
+<p>מפרט אימות ה-HTTP כולל ממלכות (realms) המספקות מבנה שרירותי, תלוי-הטמעה לחלוקה נוספת של משאבים משותפים ל-URI שורש נתון. מחרוזת ערך הממלכה, אם היא קיימת, משולבת עם ה-URI הקנוני של השורש כדי ליצור את רכיב מרחב ההגנה של האתר. דבר זה מאפשר בפועל לשרת להגדיר תחומי אימות נפרדים תחת URI שורש אחד.</p>
+<h2>חיבור מוצפן (Encrypted connection)</h2><p>הדרך הפופולרית ביותר ליצירת חיבור HTTP מוצפן היא HTTPS. קיימות גם שתי שיטות נוספות ליצירת חיבור HTTP מוצפן: פרוטוקול העברת היפר-טקסט מאובטח (Secure Hypertext Transfer Protocol), ושימוש בכותרת השדרוג של HTTP/1.1 (Upgrade header) כדי לציין שדרוג ל-TLS. עם זאת, תמיכת דפדפנים בשתי שיטות אלו היא כמעט אפסית.</p>
+<h2>פורמט הודעה (Message format)</h2><p>סעיף זה מתאר הודעות עבור HTTP/1.1. גרסאות מתקדמות יותר, HTTP/2 ו-HTTP/3, עושות שימוש בפרוטוקול בינארי, שבו כותרות מוקודדות במסגרת HEADERS יחידה ואפס מסגרות CONTINUATION או יותר תוך שימוש ב-HPACK (עבור HTTP/2) או QPACK (עבור HTTP/3), אשר שתיהן מספקות דחיסת כותרות יעילה. שורת הבקשה או התגובה מגרסת HTTP/1 הוחלפה גם היא במספר שדות פאודו-כותרת (pseudo-header fields), שכל אחד מהם מתחיל בנקודתיים (:).</p>
+<p>ברמה הגבוהה ביותר, הודעה מורכבת מכותרת שלאחריה גוף הודעה.</p>
+<h2>Header</h2><p>A header consists of lines of ASCII text; each terminated with a carriage return and line feed sequence. The layout for both a request and a response header is:</p>
+<p>Start line Structured data that differs for request vs. response. Header fields Zero or more header field lines (at least 1 for HTTP/1.1); see below. Empty line Marks the end of the header.</p>
+</div>
+</article>
+<div class="attribution-bar">
+<p>📖 <strong>מקור:</strong> <a href="https://en.wikipedia.org/wiki/HTTP" target="_blank" rel="noopener noreferrer">HTTP — Wikipedia (English)</a> &nbsp;|&nbsp; 👥 <a href="https://en.wikipedia.org/w/index.php?title=HTTP&action=history" target="_blank" rel="noopener noreferrer">תורמים לערך המקורי</a></p>
+</div>
+<div class="disclaimer-banner">
+⚠️ תרגום זה נוצר אוטומטית בעזרת בינה מלאכותית ועשוי להכיל אי-דיוקים. המקור הסמכותי הוא ויקיפדיה האנגלית. תוכן זה מופץ תחת רישיון <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.he" target="_blank" rel="noopener">CC BY-SA 4.0</a>. "ויקיפדיה" הוא סימן מסחרי רשום של קרן ויקימדיה — אתר זה אינו קשור לקרן ויקימדיה.
+</div>
+</main>
+<footer role="contentinfo">
+<div class="ft-inner">
+<div class="ft-top">
+<div class="ft-brand"><div class="bn">היברופדיה | HEBROPEDIA</div><p>ויקיפדיה האנגלית בעברית — תרגום בינה מלאכותית</p></div>
+<nav class="ft-links" aria-label="קישורי אתר"><h3>מידע</h3><ul>
+<li><a href="index.html">כל הערכים</a></li>
+<li><a href="terms.html">תנאי שימוש</a></li>
+<li><a href="privacy.html">מדיניות פרטיות</a></li>
+<li><a href="accessibility.html">הצהרת נגישות</a></li>
+<li><a href="mailto:mmwikiped@gmail.com">צור קשר / הסרה</a></li>
+</ul></nav>
+</div>
+<div class="ft-bottom">
+<span>© 2026 היברופדיה | מופעל על-ידי Gemini AI</span>
+<span>תוכן: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.he" target="_blank" rel="noopener">CC BY-SA 4.0</a> | Wikipedia / Wikimedia Foundation</span>
+</div>
+</div>
+</footer>
+</body>
+</html>
