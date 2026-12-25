@@ -2825,4 +2825,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/francesca_eastwood.html</loc>
+    <lastmod>Fri Dec 25 2026 00:00:00 GMT+0200 (Israel Standard Time)</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://YOUR_NEW_GITHUB_USERNAME_HERE.github.io/Knowledge/frances_fisher.html</loc>
+    <lastmod>Fri Dec 25 2026 00:00:00 GMT+0200 (Israel Standard Time)</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
